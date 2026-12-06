@@ -11,4 +11,4 @@ jobs:
         with: {gradle-version: "9.2.0"}
       - run: gradle build
       - uses: actions/upload-artifact@v4
-        with: {name: pulsevisual, path: "build/libs/*.jar}
+        with: {name: pulsevisual, path: "build/libs/*.jar"}
